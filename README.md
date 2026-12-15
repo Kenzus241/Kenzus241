@@ -34,7 +34,7 @@
 <!-- ================= ANIMATION TEXTE ================= -->
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=4F8EF7&center=true&vCenter=true&width=600&lines=Python+%7C+C+%7C+TypeScript;Full-Stack+avec+Nuxt;SQL+et+bases+de+donnees)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=C8A058&center=true&vCenter=true&width=600&lines=Python+%7C+C+%7C+TypeScript;Full-Stack+avec+Nuxt;SQL+et+bases+de+donnees)](https://git.io/typing-svg)
 
 </div>
 
@@ -48,10 +48,10 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Kenzus241&show_icons=true&theme=radical&hide_border=true&title_color=4F8EF7&icon_color=4F8EF7&text_color=4F8EF7&bg_color=0D1117" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kenzus241&layout=compact&theme=radical&hide_border=true&title_color=4F8EF7&text_color=4F8EF7&bg_color=0D1117" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api?username=Kenzus241&show_icons=true&theme=radical&hide_border=true&title_color=E0BE73&icon_color=C8A058&text_color=F8F0F8&bg_color=2E0A2F" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kenzus241&layout=compact&theme=radical&hide_border=true&title_color=E0BE73&text_color=F8F0F8&bg_color=2E0A2F" width="49%" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Kenzus241&theme=radical&hide_border=true&background=0D1117&ring=4F8EF7&fire=4F8EF7&currStreakLabel=4F8EF7&sideLabels=4F8EF7&currStreakNum=4F8EF7&sideNums=4F8EF7&dates=4F8EF7" width="60%" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Kenzus241&theme=radical&hide_border=true&background=2E0A2F&ring=C8A058&fire=E0BE73&currStreakLabel=E0BE73&sideLabels=F8F0F8&currStreakNum=E0BE73&sideNums=C8A058&dates=F8F0F8" width="60%" />
 
 </div>
 
@@ -66,16 +66,16 @@
 <div align="center">
 
 <a href="https://linkedin.com/in/bernes-ndoussy">
-  <img src="https://img.shields.io/badge/LinkedIn-4F8EF7?style=flat&logo=linkedin&logoColor=4F8EF7&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/LinkedIn-C8A058?style=flat&logo=linkedin&logoColor=E0BE73&labelColor=2E0A2F" />
 </a>
 <a href="https://www.instagram.com/__kenzus__/">
-  <img src="https://img.shields.io/badge/Instagram-4F8EF7?style=flat&logo=instagram&logoColor=4F8EF7&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/Instagram-C8A058?style=flat&logo=instagram&logoColor=E0BE73&labelColor=2E0A2F" />
 </a>
 <a href="mailto:[ndoussybernes@gmail.com]]">
-  <img src="https://img.shields.io/badge/Email-4F8EF7?style=flat&logo=gmail&logoColor=4F8EF7&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/Email-C8A058?style=flat&logo=gmail&logoColor=E0BE73&labelColor=2E0A2F" />
 </a>
 <a href="https://kenzus241.github.io/">
-  <img src="https://img.shields.io/badge/Portfolio-4F8EF7?style=flat&logo=todoist&logoColor=4F8EF7&labelColor=0D1117" />
+  <img src="https://img.shields.io/badge/Portfolio-C8A058?style=flat&logo=todoist&logoColor=E0BE73&labelColor=2E0A2F" />
 </a>
 
 </div>
@@ -85,7 +85,7 @@
 <!-- ================= VISITEURS ================= -->
 <div align="center">
 
-<img src="https://komarev.com/ghpvc/?username=Kenzus241&color=4F8EF7&style=flat&label=Visiteurs" />
+<img src="https://komarev.com/ghpvc/?username=Kenzus241&color=C8A058&style=flat&label=Visiteurs" />
 
 </div>
 

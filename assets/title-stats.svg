@@ -1,3 +1,10 @@
 <svg width="360" height="44" viewBox="0 0 360 44" xmlns="http://www.w3.org/2000/svg">
-  <text x="0" y="31" font-family="'Segoe UI', Arial, sans-serif" font-size="28" font-weight="900" fill="#4F8EF7">Statistiques GitHub</text>
+  <defs>
+    <linearGradient id="goldGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E0BE73"/>
+      <stop offset="55%" stop-color="#C8A058"/>
+      <stop offset="100%" stop-color="#B48844"/>
+    </linearGradient>
+  </defs>
+  <text x="0" y="31" font-family="'Segoe UI', Arial, sans-serif" font-size="28" font-weight="900" fill="url(#goldGrad)">Statistiques GitHub</text>
 </svg>

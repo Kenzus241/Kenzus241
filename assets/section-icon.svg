@@ -1,13 +1,18 @@
 <svg width="60" height="60" viewBox="0 0 60 60" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="borderGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#4F8EF7"/>
-      <stop offset="55%" stop-color="#4F8EF7"/>
-      <stop offset="100%" stop-color="#4F8EF7"/>
+      <stop offset="0%" stop-color="#E0BE73"/>
+      <stop offset="55%" stop-color="#C8A058"/>
+      <stop offset="100%" stop-color="#B48844"/>
+    </linearGradient>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2E0A2F"/>
+      <stop offset="55%" stop-color="#4C124C"/>
+      <stop offset="100%" stop-color="#712070"/>
     </linearGradient>
   </defs>
-  <rect x="6" y="6" width="48" height="48" rx="14" fill="#0D1117" stroke="url(#borderGrad2)" stroke-width="3"/>
-  <circle cx="20" cy="20" r="3" fill="#4F8EF7"/>
-  <circle cx="30" cy="20" r="3" fill="#4F8EF7"/>
-  <circle cx="40" cy="20" r="3" fill="#4F8EF7"/>
+  <rect x="6" y="6" width="48" height="48" rx="14" fill="url(#bgGrad)" stroke="url(#borderGrad2)" stroke-width="3"/>
+  <circle cx="20" cy="20" r="3" fill="#E0BE73"/>
+  <circle cx="30" cy="20" r="3" fill="#C8A058"/>
+  <circle cx="40" cy="20" r="3" fill="#B48844"/>
 </svg>
