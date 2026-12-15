@@ -1,10 +1,16 @@
-<svg width="310" height="44" viewBox="0 0 310 44" xmlns="http://www.w3.org/2000/svg">
+<svg width="240" height="44" viewBox="0 0 240 44" xmlns="http://www.w3.org/2000/svg">
   <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2E0A2F"/>
+      <stop offset="60%" stop-color="#4C124C"/>
+      <stop offset="100%" stop-color="#2E0A2F"/>
+    </linearGradient>
     <linearGradient id="goldGrad" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#E0BE73"/>
       <stop offset="55%" stop-color="#C8A058"/>
       <stop offset="100%" stop-color="#B48844"/>
     </linearGradient>
   </defs>
-  <text x="0" y="31" font-family="'Segoe UI', Arial, sans-serif" font-size="28" font-weight="900" fill="url(#goldGrad)">Mes compétences</text>
+  <rect x="1.5" y="1.5" width="237" height="41" rx="11" fill="url(#bgGrad)" stroke="url(#goldGrad)" stroke-width="2"/>
+  <text x="120" y="29" text-anchor="middle" font-family="'Segoe UI', Arial, sans-serif" font-size="22" font-weight="800" fill="url(#goldGrad)">Mes compétences</text>
 </svg>

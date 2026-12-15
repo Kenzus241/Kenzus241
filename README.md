@@ -12,11 +12,11 @@
   <img src="assets/title-about.svg" height="34" align="center" alt="À propos de moi" />
 </p>
 
-- Je travaille actuellement sur des projets autour de la data, de l'IA et du développement web.
-- J'apprends Vue, Nuxt et les bonnes pratiques full-stack pour créer des interfaces solides.
-- J'aime transformer des idées utiles en produits clairs, robustes et agréables à utiliser.
-- Mes sujets favoris : Python, SQL, machine learning, dashboards et automatisation.
-- Tu peux me contacter pour échanger autour d'un projet, d'une idée ou d'une collaboration.
+<div align="center">
+
+<img src="assets/about-text.svg" width="100%" alt="À propos de moi" />
+
+</div>
 
 <br>
 
@@ -34,7 +34,7 @@
 <!-- ================= ANIMATION TEXTE ================= -->
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=C8A058&center=true&vCenter=true&width=600&lines=Python+%7C+C+%7C+TypeScript;Full-Stack+avec+Nuxt;SQL+et+bases+de+donnees)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=E0BE73&background=2E0A2F&center=true&vCenter=true&width=600&lines=Python+%7C+C+%7C+TypeScript;Full-Stack+avec+Nuxt;SQL+et+bases+de+donnees)](https://git.io/typing-svg)
 
 </div>
 
