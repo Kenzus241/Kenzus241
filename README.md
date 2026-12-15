@@ -34,7 +34,7 @@
 <!-- ================= ANIMATION TEXTE ================= -->
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&duration=3000&pause=800&color=E0BE73&background=2E0A2F&center=true&vCenter=true&width=600&lines=Python+%7C+C+%7C+TypeScript;Full-Stack+avec+Nuxt;SQL+et+bases+de+donnees)](https://git.io/typing-svg)
+<img src="assets/typing.svg" width="100%" alt="Python | C | TypeScript — Full-Stack avec Nuxt — SQL et bases de données" />
 
 </div>
 
@@ -48,10 +48,10 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Kenzus241&show_icons=true&theme=radical&hide_border=true&title_color=E0BE73&icon_color=C8A058&text_color=F8F0F8&bg_color=2E0A2F" width="49%" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kenzus241&layout=compact&theme=radical&hide_border=true&title_color=E0BE73&text_color=F8F0F8&bg_color=2E0A2F" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api?username=Kenzus241&show_icons=true&theme=radical&hide_border=false&border_color=C8A058&border_radius=14&title_color=E0BE73&icon_color=C8A058&text_color=F8F0F8&bg_color=135,2E0A2F,4C124C" width="49%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kenzus241&layout=compact&theme=radical&hide_border=false&border_color=C8A058&border_radius=14&title_color=E0BE73&text_color=F8F0F8&bg_color=135,2E0A2F,4C124C" width="49%" />
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Kenzus241&theme=radical&hide_border=true&background=2E0A2F&ring=C8A058&fire=E0BE73&currStreakLabel=E0BE73&sideLabels=F8F0F8&currStreakNum=E0BE73&sideNums=C8A058&dates=F8F0F8" width="60%" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Kenzus241&theme=radical&hide_border=false&border=C8A058&border_radius=14&background=135,2E0A2F,4C124C&ring=C8A058&fire=E0BE73&currStreakLabel=E0BE73&sideLabels=F8F0F8&currStreakNum=E0BE73&sideNums=C8A058&dates=F8F0F8" width="60%" />
 
 </div>
 
